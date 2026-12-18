@@ -1,0 +1,35 @@
+Broforce iOS Port — NOTICE
+
+This repository contains ONLY source code written for the iOS port:
+runtime injection (BroforceAndroid.Runtime), Mono.Cecil patches, build scripts,
+shaders/UI code and documentation (including engineering notes in DEV_NOTES.md,
+which describe our own code and observations without game assets or game code).
+本仓库只包含为 iOS 移植编写的源代码：运行时注入、Mono.Cecil 补丁、构建脚本、shader/UI 代码与文档。
+
+It does NOT contain and must NOT be used to redistribute:
+本仓库不包含、也不得用于再分发：
+  - Broforce game data, assets, DLLs (Assembly-CSharp.dll etc.) or extracted
+    art/audio/level files;
+    Broforce 游戏数据、资源、DLL（Assembly-CSharp.dll 等）或导出的美术/音频/关卡文件；
+  - the compiled iOS application bundle;
+    编译好的 iOS 应用包（.app）；
+  - Unity editor binaries or Unity license files (Unity_*.alf / *.ulf);
+    Unity 编辑器二进制或 Unity 许可文件（Unity_*.alf / *.ulf）；
+  - the bundled CJK font (Port/fonts/UIUnicode.ttf, Arial Unicode MS) — supply your own
+    licensed CJK TTF locally or let the panel fall back to iOS system fonts.
+    内置中文字体（Arial Unicode MS）——请自备有授权的 CJK TTF，或让面板回退 iOS 系统字体。
+
+To build you must own a legitimate copy of Broforce (Free Lives / Devolver Digital)
+and a licensed Unity 2017.4 editor of your own.
+构建需要你自备正版 Broforce 与正版 Unity 2017.4 编辑器。
+
+Credits / 致谢:
+  - Original iOS port foundation (patch runtime, export/build pipeline):
+      Gustavo Belmante Ribeiro — MIT License (see Port/LICENSE)
+      原 iOS 移植基础工程（补丁运行时、导出/构建管线）：Gustavo Belmante Ribeiro（MIT，见 Port/LICENSE）
+  - Broforce iOS Port ("Yi Fei" edition): mod panel, cheats, LAN direct
+    multiplayer, level list/boss thumbnails, UI and rendering fixes: Yi Fei
+      本版（Yi Fei 版）：魔改面板、作弊、局域网直连联机、关卡列表/BOSS 缩略图、界面与渲染修复：Yi Fei
+  - Broforce is © Free Lives / Devolver Digital. This is a fan/personal port
+    project and is not affiliated with or endorsed by them.
+      Broforce 版权归 Free Lives / Devolver Digital 所有；本项目为爱好者个人移植，与官方无关。

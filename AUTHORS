@@ -1,0 +1,10 @@
+Broforce iOS Port — Authors / 作者
+
+Yi Fei
+  Author of this edition: mod panel, cheats, LAN direct multiplayer, UI/rendering fixes,
+  FPS panel, item menu, level ordering, open-source packaging.
+  本版作者：魔改面板、作弊、局域网直连联机、界面与渲染修复、FPS 面板、道具菜单、关卡排序、开源整理。
+
+Gustavo Belmante Ribeiro
+  Original iOS port foundation / patch runtime (MIT License, see Port/LICENSE).
+  原 iOS 移植基础工程 / 补丁运行时（MIT 许可，见 Port/LICENSE）。

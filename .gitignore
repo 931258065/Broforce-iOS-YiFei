@@ -1,0 +1,25 @@
+.DS_Store
+/Broforce copy.zip
+OriginalGame/
+/Tools/*
+!/Tools/mp-server/
+export/
+build/
+DerivedData/
+__pycache__/
+**/xcuserdata/
+
+# Proprietary / generated content that must not be published (see NOTICE)
+/UnityLicenseLocal/
+**/Unity_*.alf
+/Port/bosses/
+/Port/patcher/bin/
+/Port/patcher/obj/
+/Port/runtime/bin/
+/Port/runtime/obj/
+/Tools/mp-server/lib/
+/Tools/mp-server/build/
+*.exe
+
+# Bundled CJK font (Arial Unicode MS is not redistributable; supply your own TTF locally)
+/Port/fonts/
